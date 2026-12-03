@@ -21,7 +21,6 @@ import {
   FiX,
   FiMoon,
   FiSun,
-  FiLock,
 } from "react-icons/fi";
 
 import logo from "./assets/logo_animado.webm";
@@ -191,13 +190,11 @@ function Sidebar() {
 
 function TerminalPanel() {
   return (
-    <div className="terminal-panel terminal-error">
+    <div className="terminal-panel">
       <div className="terminal-header">
         <FiTerminal />
 
-        <span>
-          MISAO.exe
-        </span>
+        <span>MISAO.exe</span>
 
         <div className="terminal-dots">
           <i />
@@ -208,33 +205,19 @@ function TerminalPanel() {
 
       <div className="terminal-content">
         <p>
-          <span>&gt;</span>
-          {" "}Loading operator data...
+          <span>&gt;</span> Loading data...
         </p>
 
         <p>
-          <span>&gt;</span>
-          {" "}Connecting to MODEL_V2...
+          <span>&gt;</span> Connecting to server...
         </p>
 
-        <p className="terminal-warning">
-          <span>&gt;</span>
-          {" "}WARNING: encrypted data detected
+        <p>
+          <span>&gt;</span> Initialize variables...
         </p>
 
-        <p className="terminal-error-line">
-          <span>&gt;</span>
-          {" "}ERROR: failed to load operator profile
-        </p>
-
-        <p className="terminal-error-line">
-          <span>&gt;</span>
-          {" "}ACCESS_DENIED
-        </p>
-
-        <p className="terminal-offline-line">
-          <span>&gt;</span>
-          {" "}SYSTEM OFFLINE_
+        <p className="terminal-highlight">
+          <span>&gt;</span> Bienvenido ♥
         </p>
 
         <div className="terminal-cursor" />
@@ -245,24 +228,21 @@ function TerminalPanel() {
 
 
 /* ============================================================
-   PROFILE CENSURADO
+   PROFILE
 ============================================================ */
 
 function ProfileCard() {
   return (
     <section
-      className="profile-card censored-profile"
+      className="profile-card"
       id="about"
     >
-      {/* AVATAR */}
-
       <div className="profile-avatar">
-        <div className="avatar-ring censored-avatar-ring">
-          <div className="avatar-core censored-avatar">
+        <div className="avatar-ring">
+          <div className="avatar-core">
             <img
               src={profile1}
-              alt=""
-              aria-hidden="true"
+              alt="MiSaO VT"
               className="avatar-image avatar-image-default"
             />
 
@@ -272,90 +252,54 @@ function ProfileCard() {
               aria-hidden="true"
               className="avatar-image avatar-image-hover"
             />
-
-            <div className="avatar-censor-grid" />
-
-            <div className="avatar-censor-bar censor-bar-1">
-              REDACTED
-            </div>
-
-            <div className="avatar-censor-bar censor-bar-2">
-              █████████
-            </div>
-
-            <div className="avatar-scanline" />
           </div>
         </div>
 
-        <div className="online-pill offline-pill">
+        <div className="online-pill">
           <span />
-          OFFLINE
+          ONLINE
         </div>
       </div>
 
-
-      {/* INFORMACIÓN */}
-
-      <div className="profile-content censored-content">
+      <div className="profile-content">
         <div className="profile-heading">
           <div>
             <span className="profile-label">
               // OPERATOR_PROFILE
             </span>
 
-            <h1 className="redacted-title">
-              ██████ ██████
+            <h1>
+              MiSaO VTuber
               <b>✦</b>
             </h1>
           </div>
         </div>
 
-        <div className="profile-role redacted-role">
-          <span className="redacted-text">
-            ███████████
-          </span>
-
+        <p className="profile-role">
+          Avatar Virtual
           <i>✦</i>
-
-          <span className="redacted-text">
-            ███████
-          </span>
-
+          Gaming
           <i>✦</i>
+          Creador de Contenido
+        </p>
 
-          <span className="redacted-text">
-            ███████████████
-          </span>
-        </div>
+        <p className="profile-description">
+          Sistema de vigilancia con acceso a internet. ♡
+          <br />
+          No se recomienda dejarlo sin supervisión.
+        </p>
 
-        <div className="classified-description">
-          <FiLock />
-
-          <div>
-            <strong>
-              OPERATOR DATA CLASSIFIED
-            </strong>
-
-            <span>
-              No autorizado para visualizar esta información.
-            </span>
-          </div>
-        </div>
-
-        <div className="profile-tags classified-tags">
-          <span>[LOCKED]</span>
-          <span>[REDACTED]</span>
-          <span>[ENCRYPTED]</span>
-          <span>[UNKNOWN]</span>
-          <span>[???]</span>
+        <div className="profile-tags">
+          <span>JUEGOS</span>
+          <span>TECNOLOGÍA</span>
+          <span>STREAMING</span>
+          <span>LIVE</span>
+          <span>SILLY</span>
         </div>
       </div>
 
-
-      {/* TRACKING */}
-
       <div
-        className="profile-decoration reticle-decoration corrupted-reticle"
+        className="profile-decoration reticle-decoration"
         aria-hidden="true"
       >
         <div className="reticle">
@@ -372,24 +316,12 @@ function ProfileCard() {
           <div className="reticle-corner reticle-corner-br" />
 
           <div className="reticle-sweep" />
-
           <div className="reticle-dot" />
         </div>
 
         <span className="reticle-label">
-          TRACKING_FAILED
+          TRACKING_ON
         </span>
-      </div>
-
-
-      {/* CLASSIFIED */}
-
-      <div
-        className="classified-overlay-label"
-        aria-hidden="true"
-      >
-        <FiLock />
-        CLASSIFIED
       </div>
     </section>
   );
@@ -640,8 +572,8 @@ function App() {
                 BUILT WITH ♡ + CAFFEINE // MoonDev
               </span>
 
-              <span className="footer-offline">
-                STATUS: OFFLINE
+              <span>
+                STATUS: ONLINE
               </span>
             </footer>
           </div>
